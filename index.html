@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zodiglow</title>
+<meta name="description" content="Zodiglow: Daily horoscope and zodiac compatibility for Android.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F3EC;--card:#FFFFFF;--text:#1E1B3A;--muted:#5E5A6E;--line:#E6E0D8;--brand:#4B3B8F;--accent:#B8862B}
+@media (prefers-color-scheme:dark){:root{--bg:#0B1026;--card:#161E44;--text:#EEEAF2;--muted:#ABA6BC;--line:#33304A;--brand:#E9C46A;--accent:#B8862B}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-text-size-adjust:100%}
+header{max-width:760px;margin:0 auto;padding:40px 20px 8px;display:flex;align-items:center;gap:14px}
+header img{width:48px;height:48px;border-radius:12px}
+header a{color:inherit;text-decoration:none;font-weight:800;font-size:22px;letter-spacing:-.3px}
+main{max-width:760px;margin:0 auto;padding:8px 20px 48px}
+h1{font-size:clamp(30px,6vw,40px);line-height:1.15;letter-spacing:-.8px;margin:16px 0 6px}
+.updated{color:var(--muted);margin:0 0 28px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:0 0 14px}
+h2{font-size:19px;margin:0 0 6px;letter-spacing:-.2px}
+section p{margin:0;color:var(--text);overflow-wrap:anywhere}
+a{color:var(--brand)}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+nav a{display:inline-block;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-weight:600}
+.cards a{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:0 0 14px;text-decoration:none;color:var(--text)}
+.cards a strong{display:block;font-size:19px;color:var(--brand)}
+footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><img src="icon.png" alt=""><a href="./">Zodiglow</a></header>
+<main>
+<h1>Zodiglow</h1>
+<p class="updated">Daily horoscope and zodiac compatibility for Android.</p>
+<div class="cards">
+<a href="privacy.html"><strong>Privacy policy</strong>What the app stores on your phone, and what the Google services in it collect.</a>
+<a href="terms.html"><strong>Terms of use</strong>Premium, rewards and the entertainment disclaimer.</a>
+<a href="mailto:support.zodiglow@gmail.com"><strong>Contact support</strong>support.zodiglow@gmail.com</a>
+</div>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="mailto:support.zodiglow@gmail.com">Contact</a></nav>
+</main>
+<footer>© 2026 Zodiglow. Contact: <a href="mailto:support.zodiglow@gmail.com">support.zodiglow@gmail.com</a></footer>
+</body>
+</html>
